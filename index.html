@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="massage — студия релакс-массажа, медитации и бережного восстановления. Пространство тишины, заботы и глубокого отдыха."
+    />
+    <title>massage — студия релакс-массажа</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>После каждого сеанса — ароматный чай</span>
+      <a href="#booking">записаться на сеанс</a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="massage — на главную">
+        <span>massage</span>
+        <small>relax massage studio</small>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span>м</span><span>е</span><span>н</span><span>ю</span>
+      </button>
+    </header>
+
+    <div class="menu-panel" id="site-menu" aria-hidden="true">
+      <button class="menu-close" type="button" aria-label="Закрыть меню">закрыть</button>
+      <nav aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#approach">Почему у нас</a>
+        <a href="#about">О студии</a>
+        <a href="#booking">Забронировать</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <p>Релакс-массаж · медитация · забота</p>
+    </div>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-shade"></div>
+        <p class="eyebrow hero-kicker reveal">студия релакс-массажа</p>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>тишина · забота · отдых · восстановление ·</span>
+            <span>тишина · забота · отдых · восстановление ·</span>
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p>Мягкий массаж, спокойная атмосфера и время, которое можно полностью посвятить себе.</p>
+          <a class="button" href="#booking">выбрать время</a>
+          <span class="hero-note">Массаж · медитации · уход за лицом</span>
+        </div>
+        <div class="hero-socials" aria-label="Студия в MAX">
+          <span class="hero-socials-label">мы на связи в MAX</span>
+          <a class="hero-social-link hero-social-personal" href="https://max.ru/u/f9LHodD0cOK5vE9qasi6SCvyKGYl5hfeX8bUfefPZxI3rPqWaghyOt3q7nI" target="_blank" rel="noopener noreferrer">
+            <span>написать лично</span><b aria-hidden="true">↗</b>
+          </a>
+          <a class="hero-social-link hero-social-channel" href="https://max.ru/join/4Eo2czGxR9QL1zbxfA0QeXDfvB2WPgKbS3PK8Di0ZaU" target="_blank" rel="noopener noreferrer">
+            <span>канал студии</span><b aria-hidden="true">↗</b>
+          </a>
+        </div>
+        <div class="wave wave-light"></div>
+      </section>
+
+      <section class="silence olive-section" id="silence">
+        <div class="silence-visual reveal">
+          <img src="assets/ritual-still-life.png" alt="Льняные полотенца и ветвь оливы в тихой студии" />
+          <span class="scribble">время замедлиться<br />и услышать себя</span>
+        </div>
+        <div class="silence-copy reveal">
+          <p class="eyebrow">пространство глубокой перезагрузки</p>
+          <h2>Здесь можно<br /><em>замедлиться</em><br />и выдохнуть.</h2>
+          <p>
+            Мы не стремимся к интенсивной проработке через дискомфорт. В основе каждого сеанса — мягкое прикосновение, ощущение безопасности и бережное внимание к вашему состоянию. После процедуры мы предложим ароматный чай, чтобы возвращение в привычный ритм было таким же спокойным.
+          </p>
+          <a class="text-link" href="#approach">узнать об атмосфере <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="approach paper-section" id="approach">
+        <div class="section-heading reveal">
+          <p class="eyebrow">почему выбирают нашу студию</p>
+          <h2>Всё, чтобы вы могли<br /><em>по-настоящему отдохнуть.</em></h2>
+        </div>
+        <div class="approach-grid">
+          <article class="approach-card reveal">
+            <span>01</span>
+            <h3>Мягкое восстановление</h3>
+            <p>Сеанс помогает снять мышечное напряжение без болезненной проработки и лишней нагрузки.</p>
+          </article>
+          <article class="approach-card reveal">
+            <span>02</span>
+            <h3>Спокойная атмосфера</h3>
+            <p>Приглушённый свет, тишина и внимание к деталям помогают отвлечься от суеты и погрузиться в ощущения.</p>
+          </article>
+          <article class="approach-card reveal">
+            <span>03</span>
+            <h3>Время для себя</h3>
+            <p>После процедуры не нужно сразу спешить: можно спокойно посидеть, выпить ароматного чая и сохранить ощущение отдыха.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="services paper-section" id="services">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">услуги студии</p>
+          <h2>Выберите свой отдых</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-image image-one"></div>
+            <h3>Массаж тела</h3>
+            <p class="service-description">Всё тело — 60 минут, от 2 300 ₽.<br />Шейно-воротниковая зона — 30 минут, от 1 500 ₽.<br />Голова — 30 минут, от 1 000 ₽.</p>
+            <p class="service-meta">Мягкое снятие напряжения</p>
+            <a href="#booking">выбрать массаж</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-two"></div>
+            <h3>Уход за лицом</h3>
+            <p class="service-description">Массаж лица — 60 минут, от 1 800 ₽.<br />Альгинатная маска — 20 минут, 800 ₽.<br />Маска для лица — 20 минут, 500 ₽.</p>
+            <p class="service-meta">Расслабление и мягкий уход</p>
+            <a href="#booking">выбрать процедуру</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-three"></div>
+            <h3>Медитация</h3>
+            <p class="service-description">Практика глубокого расслабления, которая помогает замедлить поток мыслей, восстановить внутренний баланс и мягко вернуться к себе.</p>
+            <p class="service-meta">30 минут · 1 000 ₽</p>
+            <a href="#booking">записаться на медитацию</a>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-four"></div>
+            <h3>Комплексные сеансы</h3>
+            <p class="service-description">Медитация + массаж лица — 30 минут, 2 500 ₽.<br />Медитация + массаж тела — 60 минут, 2 800 ₽.</p>
+            <p class="service-meta">Медитация и массаж</p>
+            <a href="#booking">выбрать программу</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="audience olive-section" id="audience">
+        <div class="audience-intro reveal">
+          <div class="mini-wave"></div>
+          <p class="eyebrow">когда особенно нужен отдых</p>
+          <h2>Для тех, кто хочет<br /><em>вернуть себе спокойствие</em></h2>
+        </div>
+        <div class="audience-list">
+          <div class="audience-row reveal"><span>01</span><p>Вы чувствуете усталость и мышечное напряжение, которое не проходит после сна.</p></div>
+          <div class="audience-row reveal"><span>02</span><p>Вам сложно остановить поток мыслей и по-настоящему переключиться на отдых.</p></div>
+          <div class="audience-row reveal"><span>03</span><p>Хочется мягкого ухода за телом без болезненных и слишком интенсивных техник.</p></div>
+          <div class="audience-row reveal"><span>04</span><p>Нужно спокойное место, где можно побыть в тишине и посвятить время только себе.</p></div>
+        </div>
+      </section>
+
+      <section class="results paper-section" id="results">
+        <div class="section-heading reveal">
+          <p class="eyebrow">после сеанса</p>
+          <h2>Возвращайтесь к делам<br /><em>в другом состоянии.</em></h2>
+        </div>
+        <div class="result-grid">
+          <article class="result-item reveal"><span>✦</span><h3>Легче</h3><p>Мышечное напряжение уменьшается, а движения становятся более свободными.</p></article>
+          <article class="result-item reveal"><span>✦</span><h3>Спокойнее</h3><p>Темп мыслей замедляется, дыхание выравнивается, возвращается внутренний баланс.</p></article>
+          <article class="result-item reveal"><span>✦</span><h3>Теплее</h3><p>Забота, спокойное завершение и ароматный чай помогают сохранить состояние отдыха.</p></article>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="testimonial-image" aria-hidden="true"></div>
+        <div class="testimonial-copy">
+          <p class="eyebrow">впечатления гостей</p>
+          <div class="testimonial-stage" aria-live="polite">
+            <blockquote class="testimonial active">
+              «Очень спокойное и уютное место. Уже в первые минуты получилось отпустить мысли и просто отдыхать.»
+              <cite>— после массажа всего тела</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              «После сеанса стало легче в плечах и заметно спокойнее внутри. А чай в конце — отдельное удовольствие.»
+              <cite>— после массажа шейно-воротниковой зоны</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              «Медитация и массаж помогли полностью переключиться. Вышла из студии отдохнувшей и наполненной.»
+              <cite>— после ритуала с медитацией</cite>
+            </blockquote>
+          </div>
+          <div class="testimonial-controls">
+            <button type="button" data-direction="prev" aria-label="Предыдущий отзыв">←</button>
+            <span><b>1</b> / 3</span>
+            <button type="button" data-direction="next" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about olive-section" id="about">
+        <div class="about-image reveal"><img src="assets/therapist.png" alt="Мастер студии релакс-массажа" /></div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">о студии</p>
+          <h2>Забота, которую<br />можно почувствовать.</h2>
+          <p class="about-lead">Студия релакс-массажа — это пространство для глубокой перезагрузки, отдыха и восстановления внутреннего баланса.</p>
+          <p>Здесь не торопят, не перегружают разговорами и не работают через боль. Каждый сеанс проходит в спокойном ритме и подстраивается под ваше самочувствие. Можно закрыть глаза, прислушаться к ощущениям, помедитировать и на время оставить внешний мир за дверью.</p>
+          <div class="credentials"><span>мягкие техники</span><span>атмосфера безопасности</span><span>ароматный чай после сеанса</span></div>
+        </div>
+      </section>
+
+      <section class="booking paper-section" id="booking">
+        <div class="booking-intro reveal">
+          <p class="eyebrow">запись на сеанс</p>
+          <h2>Ваш отдых<br /><em>может начаться здесь.</em></h2>
+          <p>Выберите подходящую процедуру и удобное время в расписании студии. Запись займёт несколько минут и сразу появится в системе DIKIDI.</p>
+        </div>
+        <div class="booking-widget-card reveal">
+          <div class="booking-widget-topline">
+            <span>онлайн-запись</span>
+            <span>DIKIDI</span>
+          </div>
+          <div class="booking-widget-copy">
+            <p class="eyebrow">бронирование без звонка</p>
+            <h3>Выберите свой<br /><em>момент тишины.</em></h3>
+            <p>В форме откроются актуальные услуги и свободные часы. После подтверждения запись сохранится в вашем профиле DIKIDI.</p>
+          </div>
+          <a class="button dikidi-booking-button" href="https://dikidi.net/#widget=214558">выбрать услугу и время <span aria-hidden="true">↗</span></a>
+          <p class="booking-widget-note">Откроется защищённая форма онлайн-записи DIKIDI</p>
+        </div>
+      </section>
+
+      <section class="contacts olive-section" id="contacts">
+        <div class="contact-title reveal">
+          <p class="eyebrow">контакты</p>
+          <h2>Место, где<br /><em>можно выдохнуть.</em></h2>
+        </div>
+        <div class="contact-details reveal">
+          <div><span>формат</span><p>Очные сеансы в студии</p></div>
+          <div><span>локация</span><p>Точный адрес — в подтверждении записи</p></div>
+          <div><span>телефон</span><a class="contact-link" href="tel:+79533154499">8 953 315-44-99 <span aria-hidden="true">↗</span></a></div>
+          <div><span>MAX</span><a class="contact-link" href="https://max.ru/u/f9LHodD0cOK5vE9qasi6SCvyKGYl5hfeX8bUfefPZxI3rPqWaghyOt3q7nI" target="_blank" rel="noopener noreferrer">написать лично <span aria-hidden="true">↗</span></a></div>
+          <div><span>канал</span><a class="contact-link" href="https://max.ru/join/4Eo2czGxR9QL1zbxfA0QeXDfvB2WPgKbS3PK8Di0ZaU" target="_blank" rel="noopener noreferrer">канал студии в MAX <span aria-hidden="true">↗</span></a></div>
+          <div><span>часы</span><p>Ежедневно · по предварительной записи</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#hero"><span>massage</span><small>relax massage studio</small></a>
+      <div class="footer-links"><a href="#services">услуги</a><a href="#approach">почему у нас</a><a href="#booking">запись</a><a href="#contacts">контакты</a></div>
+      <div class="footer-meta"><span>© 2026 massage</span><a href="#">политика конфиденциальности</a><a href="#hero">наверх ↑</a></div>
+    </footer>
+    <script type="text/javascript" src="https://dikidi.ru/assets/js/widget_record/widget2.min.js?v=1773811740"></script>
+  </body>
+</html>
